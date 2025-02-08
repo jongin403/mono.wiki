@@ -5,5 +5,6 @@
 - storybook, chromatic
 
 ### 링크
-- 스토리북 링크: https://main--67a705bed58732b79672a899.chromatic.com
+- 운영 스토리북: https://main--67a705bed58732b79672a899.chromatic.com
+- 스테이징 스토리북: https://develop--67a705bed58732b79672a899.chromatic.com
 - 크로마틱: https://www.chromatic.com/library?appId=67a705bed58732b79672a899 
