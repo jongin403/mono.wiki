@@ -3,7 +3,7 @@
 
 ### 기술 스택
 - vite (CSR)
+- S3 + CloudFront
 
 ### 링크
-- 운영: 예정
-- 스테이징: 예정
+- https://d37gtzri7lhn1u.cloudfront.net
